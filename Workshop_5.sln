@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Workshop_5", "Workshop_5\Workshop_5.csproj", "{8073707A-27C3-4711-A8DF-ACB3606F010E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task_4", "Task_4\Task_4.csproj", "{53CE68DF-D7D3-4F46-B3C7-7F6E8DB3EE76}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{8073707A-27C3-4711-A8DF-ACB3606F010E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8073707A-27C3-4711-A8DF-ACB3606F010E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8073707A-27C3-4711-A8DF-ACB3606F010E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53CE68DF-D7D3-4F46-B3C7-7F6E8DB3EE76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53CE68DF-D7D3-4F46-B3C7-7F6E8DB3EE76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53CE68DF-D7D3-4F46-B3C7-7F6E8DB3EE76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53CE68DF-D7D3-4F46-B3C7-7F6E8DB3EE76}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
